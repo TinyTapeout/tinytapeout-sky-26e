@@ -113,8 +113,8 @@ design__instance__count__class:fill_cell,2150
 design__instance__area__class:fill_cell,6243.49
 design__instance__count__class:tap_cell,456
 design__instance__area__class:tap_cell,570.547
-design__power_grid_violation__count__net:VGND,0
 design__power_grid_violation__count__net:VPWR,0
+design__power_grid_violation__count__net:VGND,0
 design__power_grid_violation__count,0
 flow__warnings__count:GPL-0302,1
 timing__drv__floating__nets,2
