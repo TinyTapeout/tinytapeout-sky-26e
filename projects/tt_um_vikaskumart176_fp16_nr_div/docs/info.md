@@ -134,3 +134,10 @@ None. The Tiny Tapeout demo board's microcontroller can drive the inputs and rea
 **Team:** K G Girish Kumar Holla, Vikas Kumar T, Kartik Manoj Lad, SreeHarsha M S, Tharun Reddy P
 
 **Mentors:** Shylashree N, Geetha K S
+
+## Credits
+
+We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits and Systems (ICAS) and the
+Department of Electronics and Communication Engineering (ECE) for providing the necessary resources and guidance.
+Special thanks to Dr. H V Ravish Aradhya (HoD - ECE), Dr. M Uttara Kumari (R & D Dean) and Dr. K. N. Subramanya (Principal) for their constant encouragement and support in facilitating
+this Tiny Tapeout SKY26D submission.
