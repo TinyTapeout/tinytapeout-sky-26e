@@ -1,8 +1,8 @@
 {
   "app": "custom_gds action",
-  "repo": "https://github.com/ramzxc/not-so-tiny-sparse-acc-sky130",
-  "commit": "2644af55c14d4154d635359f18d1176d0fcfa324",
-  "workflow_url": "https://github.com/ramzxc/not-so-tiny-sparse-acc-sky130/actions/runs/46409280616",
+  "repo": "https://github.com/ramzxc/rSPARK",
+  "commit": "d90890f68314ff5b2da1de43309d9667180a7945",
+  "workflow_url": "https://github.com/ramzxc/rSPARK/actions/runs/46474898935",
   "project_id": 6440,
   "sort_id": 1794461992174
 }
