@@ -3,9 +3,9 @@ project:
   title:        "8-bit ADC and DAC"      # Project title
   author:       "srcejon"      # Your name
   discord:      "srcejon"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "An 8-bit successive-approximation ADC and a resistor DAC, with their control logic in Verilog"      # One line description of what your project does
+  description:  "An 8-bit successive-approximation ADC and a resistor DAC, with their control logic and an S/PDIF receiver for the DAC in Verilog"      # One line description of what your project does
   language:     "Analog"       # other examples include Verilog, Amaranth, VHDL, etc
-  clock_hz:     10000000       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
   tiles: "1x2"          # Valid values for analog projects: 1x2, 2x2
@@ -50,13 +50,13 @@ pinout:
   uio[2]: "CMP"
   uio[3]: "START"
   uio[4]: "DAC_SRC"
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  uio[5]: "SPDIF_IN"
+  uio[6]: "SPDIF_EN"
+  uio[7]: "LOCK"
 
   # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected
-  ua[0]: "ADC_IN"
-  ua[1]: "DAC_OUT"
+  ua[0]: "DAC_OUT"
+  ua[1]: "ADC_IN"
   ua[2]: ""
   ua[3]: ""
   ua[4]: ""
