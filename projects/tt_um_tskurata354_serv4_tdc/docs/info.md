@@ -1,6 +1,6 @@
 <!---
-PROPOSAL (E5, 2026-11-29) for docs/info.md - staged submission copy, not the repository file.
-Summarised from reports/2026-11-28_serv4_e4_tt_io_01/BRINGUP.md.
+PROPOSAL (E6, 2026-11-29) for docs/info.md - staged submission copy, not the repository file.
+Summarised from reports/2026-11-29_serv4_e6_ro_integ_01/BRINGUP.md.
 -->
 
 ## How it works
@@ -19,8 +19,15 @@ The START and STOP selectors are built from identical cells, so that the same ed
 near zero. The result (16 raw taps, 5-bit count, overflow) and the CPU output are read on uo[7:0] through the
 register address on ui[4:2].
 
+Two calibration ring oscillators (`tdc_ro_d8`, `tdc_ro_d16`) are built from one NAND2 and 8 or 16 copies of the
+same custom delay cell as the TDC. Pre-layout estimates are about 1.08 GHz (D8) and 0.56 GHz (D16). Only one runs
+at a time; a 20-bit ripple counter counts its periods during a gate window of exactly 2^W clock cycles. The
+difference of the two periods, T16 - T8 = 2 x 8 x t_cell, gives the average delay of one cell (the TDC LSB)
+independent of the NAND and output loading.
+
 CTRL register (store to 0x20, data bits): [0] arm pulse, [2:1] PSEL (probe pair 0..3), [3] invert START,
 [4] invert STOP, [5] START coarse delay on (about 18 LSB, for the ALU carry probe).
+The ring oscillators are controlled from the pins only (MODE = 11, see below); the CPU has no access to them.
 
 ## How to test
 
@@ -33,10 +40,16 @@ CTRL register (store to 0x20, data bits): [0] arm pulse, [2:1] PSEL (probe pair 
 4. Set ADDR = 6/7 and read CPU_OUT on uo[7:0]. Expected values: a0_alive counts 1, 2, 3, ...; a3_x0 -> 0x00A5;
    c0_fib -> 0xB520; c0_gcd -> 0x0015; c0_crc8 -> 0x0041; c0_xorshift32 -> 0x4780; a4_fault_probe -> 0x005A with
    STATUS bit 4 = 1.
-5. ADDR = 0 reads STATUS: bit0 done, bit1 valid, bit2 overflow, bit3 armed, bit4 CPU fault, bit7:6 MODE.
+5. ADDR = 0 reads STATUS: bit0 done, bit1 valid, bit2 overflow, bit3 armed, bit4 CPU fault, bit5 RO done,
+   bit7:6 MODE.
+6. Ring oscillators without the CPU: set MODE = 11 (ui[6:5]), ui[0] = 0 (D8) or 1 (D16), ui[1] = 0 (window 256
+   clocks) or 1 (window 4096 clocks), then make a rising edge on ARM (ui[7]). After about 300 (or 4200) clocks
+   STATUS bit5 = 1 and ADDR = 4/5 give the count (ui[1] = 0: CNT[15:0]; ui[1] = 1: CNT[19:4]).
+   f_RO = count x f_clk / 256 (or count x 16 x f_clk / 4096). t_cell = (1/f16 - 1/f8) / 16.
 
 ## External hardware
 
 QSPI Pmod (v2.2) on the uio header: uio[0] flash CS#, uio[1] MOSI, uio[2] MISO, uio[3] SCK, uio[4]/uio[5] /WP and
 /HOLD (driven high by the design), uio[6]/uio[7] PSRAM CS# (driven high). A pulse generator or a second board can
-drive START/STOP on ui[0]/ui[1] for external TDC measurements.
+drive START/STOP on ui[0]/ui[1] for external TDC measurements. The RO measurement needs only the clock and the
+ui/uo pins.
