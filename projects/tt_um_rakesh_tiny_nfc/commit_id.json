@@ -1,8 +1,8 @@
 {
   "app": "custom_gds action",
   "repo": "https://github.com/rpolasa/tiny_nfc",
-  "commit": "564d7b70971ccd3bb59c7ebc9e91a94abc9b28fe",
-  "workflow_url": "https://github.com/rpolasa/tiny_nfc/actions/runs/46111411428",
+  "commit": "ddde050cfdfd7b1df8ad342c8066c5b5614024a1",
+  "workflow_url": "https://github.com/rpolasa/tiny_nfc/actions/runs/46446371687",
   "project_id": 6609,
   "sort_id": 1795106697345,
   "analog": true
