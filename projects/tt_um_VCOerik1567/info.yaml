@@ -27,7 +27,7 @@ pinout:
   # Inputs
   ui[0]: "BIT0 (band select)"
   ui[1]: "BIT1 (band select)"
-  ui[2]: ""
+  ui[2]: "EN (enable, active high; low stops the VCO)"
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
