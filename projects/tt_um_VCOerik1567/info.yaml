@@ -2,7 +2,7 @@
 project:
   title:        "Digitally Band-Switched VCO"      # Project title
   author:       "Paulcsek Erik"      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  discord:      "csontkolex"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Ring VCO with 2-bit band switching and analog tuning, about 100 kHz to 100 MHz"      # One line description of what your project does
   language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
@@ -27,7 +27,7 @@ pinout:
   # Inputs
   ui[0]: "BIT0 (band select)"
   ui[1]: "BIT1 (band select)"
-  ui[2]: ""
+  ui[2]: "EN (enable, active high; low stops the VCO)"
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
