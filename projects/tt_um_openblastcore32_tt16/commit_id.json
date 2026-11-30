@@ -1,8 +1,8 @@
 {
-  "app": "prebuilt GDS verification and packaging workflow",
+  "app": "frozen GDS workflow",
   "repo": "https://github.com/tedades/OpenBlastCore32-TT2026",
-  "commit": "44985ca0b555c314e3c7ad49790566e6c7cb9297",
-  "workflow_url": "https://github.com/tedades/OpenBlastCore32-TT2026/actions/runs/45920266171",
+  "commit": "8a5c5bb47ea0eafc8ff3b7738709a4711dca96e1",
+  "workflow_url": "https://github.com/tedades/OpenBlastCore32-TT2026/actions/runs/46496329933",
   "project_id": 6554,
   "sort_id": 1795741928186
 }
