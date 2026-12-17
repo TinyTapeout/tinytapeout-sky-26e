@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Data-Aware Adaptive Approximate 16-bit Adder"      # Project title
-  author:       "Rohan J Reddy"      # Your name
+  author: Rohan J Reddy, Ranjan AR, Nishaanth KS, Prathyush U, Dr. Eleena Mohapatra, Shylashree N, RV College of Engineering
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Magnitude-adaptive approximate 16-bit adder with exact and fixed baselines"      # One line description of what your project does
   language:     "SystemVerilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
