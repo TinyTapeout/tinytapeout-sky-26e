@@ -2,7 +2,7 @@
 # Tiny Tapeout project information
 project:
   title: "8-bit LFSR Random Number Generator"
-  author: "PRUTHVI ROHIT K ROHIT PAVAN"
+  author: "PRUTHVIRAJ R ,ROHIT N KATTI , PAVAN GOWDA HU, ROHIT , SHYLASHREE N , ELEENA MOHAPATRA ECE, RV COLLEGE OF ENGINEERING "
   discord: ""
   description: "An 8-bit Linear Feedback Shift Register generating pseudo-random sequences with programmable seed, enable and automatic reseeding."
   language: "Verilog"
