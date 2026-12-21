@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "SEA-24/4 Lightweight Block Cipher"
-  author:       "Priya Chandrakant Asuti, Manasvi Bhat K, Riya Vijayanand Naik, Dr. Eleena Mohapatra"            # <-- edit
+  author:       "Priya Chandrakant Asuti, Manasvi Bhat K, Riya Vijayanand Naik, Gurukiran, Dr. Eleena Mohapatra"            # <-- edit
   discord:      ""                     # optional
   description: "Scalable Encryption Algorithm SEA(48,8): 48-bit block/key Feistel cipher, 1 round/clock, encrypt and decrypt, serial I/O"
   language:     "Verilog"
