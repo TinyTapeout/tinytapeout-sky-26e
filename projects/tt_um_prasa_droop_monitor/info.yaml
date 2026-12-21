@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "On-Chip Supply-Droop Timing Monitor"
-  author:       "Prasad"
+  author:       "Prasad C Goudar, Peta Sai Sri Harshith, Shylashree N , R V College of Engineering"
   discord:      ""
   description:  "32-stage CMOS inverter delay line whose propagation delay increases when VDD droops."
   language:     "Verilog"
